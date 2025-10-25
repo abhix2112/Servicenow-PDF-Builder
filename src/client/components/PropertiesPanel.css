@@ -1,0 +1,299 @@
+.properties-panel {
+  width: 300px;
+  background: white;
+  border-left: 2px solid #dee2e6;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+}
+
+.properties-header {
+  background: linear-gradient(135deg, #28a745, #20c997);
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.properties-header h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.element-type {
+  background: rgba(255,255,255,0.2);
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.dynamic-badge {
+  background: rgba(255, 193, 7, 0.3);
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 10px;
+  font-weight: 500;
+  color: white;
+  border: 1px solid rgba(255, 193, 7, 0.5);
+}
+
+.delete-btn {
+  background: rgba(220, 53, 69, 0.2);
+  border: none;
+  color: white;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.delete-btn:hover {
+  background: rgba(220, 53, 69, 0.4);
+}
+
+.properties-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0;
+}
+
+.no-selection {
+  padding: 40px 20px;
+  text-align: center;
+  color: #6c757d;
+}
+
+.no-selection p {
+  margin: 0;
+  font-style: italic;
+}
+
+.properties-list {
+  padding: 0;
+}
+
+.property-group {
+  border-bottom: 1px solid #e9ecef;
+  padding: 20px 15px;
+}
+
+.property-group.dynamic-section {
+  background: linear-gradient(135deg, rgba(0, 123, 255, 0.05), rgba(111, 66, 193, 0.05));
+  border: 1px solid rgba(0, 123, 255, 0.1);
+  margin: 10px;
+  border-radius: 8px;
+  border-bottom: 1px solid rgba(0, 123, 255, 0.1);
+}
+
+.property-group h4 {
+  margin: 0 0 15px 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #495057;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.dynamic-section h4 {
+  color: #007bff;
+  border-bottom-color: rgba(0, 123, 255, 0.2);
+}
+
+.property-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.property-row label {
+  font-size: 11px;
+  font-weight: 500;
+  color: #6c757d;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.dynamic-indicator {
+  font-size: 12px;
+  color: #ffc107;
+}
+
+.property-input {
+  padding: 6px 8px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  font-size: 12px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  background: white;
+}
+
+.property-input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.1);
+}
+
+.color-input {
+  height: 32px;
+  padding: 2px;
+  cursor: pointer;
+}
+
+.textarea-input {
+  resize: vertical;
+  min-height: 60px;
+  font-family: inherit;
+}
+
+.property-checkbox {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #007bff;
+}
+
+/* Dynamic Features */
+.dynamic-info {
+  background: rgba(0, 123, 255, 0.05);
+  border: 1px solid rgba(0, 123, 255, 0.15);
+  border-radius: 6px;
+  padding: 12px;
+  margin-top: 12px;
+  font-size: 11px;
+}
+
+.dynamic-info p {
+  margin: 0 0 8px 0;
+  color: #495057;
+  line-height: 1.4;
+}
+
+.dynamic-info p:last-child {
+  margin-bottom: 0;
+}
+
+.dynamic-example {
+  background: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 4px;
+  padding: 8px;
+  margin-top: 8px;
+}
+
+.dynamic-example strong {
+  display: block;
+  margin-bottom: 4px;
+  color: #495057;
+  font-size: 10px;
+}
+
+.dynamic-example code {
+  background: #e9ecef;
+  color: #495057;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  font-size: 11px;
+}
+
+.dynamic-text-input {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dynamic-text-input small {
+  color: #6c757d;
+  font-size: 10px;
+  font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .properties-panel {
+    width: 250px;
+  }
+}
+
+/* Scrollbar styling */
+.properties-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.properties-content::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.properties-content::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.properties-content::-webkit-scrollbar-thumb:hover {
+  background: #a1a1a1;
+}
+
+/* Input animations */
+.property-input {
+  transition: all 0.2s ease;
+}
+
+.property-input:hover {
+  border-color: #adb5bd;
+}
+
+.property-row {
+  animation: slideIn 0.3s ease;
+}
+
+.dynamic-section {
+  animation: slideIn 0.4s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Enhanced visual feedback for dynamic elements */
+.dynamic-section:hover {
+  background: linear-gradient(135deg, rgba(0, 123, 255, 0.08), rgba(111, 66, 193, 0.08));
+  border-color: rgba(0, 123, 255, 0.2);
+}
+
+.dynamic-text-input .property-input:focus {
+  border-color: #ffc107;
+  box-shadow: 0 0 0 2px rgba(255, 193, 7, 0.2);
+}

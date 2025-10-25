@@ -1,0 +1,6 @@
+{
+  "scope": "x_984044_pdf_build",
+  "scopeId": "b3025f21c370321013e7b8ddd401313f",
+  "name": "PDF Builder",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
